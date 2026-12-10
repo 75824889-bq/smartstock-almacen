@@ -1,0 +1,32 @@
+SMART STOCK ALMACÉN v1.5 (logo: la S de Smart Stock en verde azulado; con aviso de derechos de autor)
+========================
+Para un almacén donde NO hay ventas: entran productos (compras o donaciones) y salen a niños, patrocinados o actividades.
+
+NOVEDAD v1.1: KARDEX, PREVISIÓN Y INFORME EXCEL
+  - Kardex en el sistema: en Stock, al abrir un producto, "Ver kardex" muestra entradas, salidas y saldo después de cada movimiento.
+  - Previsión: con las salidas de los últimos 3 meses se calcula el consumo mensual, cuántos meses alcanza el stock y cuánto
+    conviene comprar (consumo del mes + mínimo - stock). Aparece en Inicio como "Para la compra del mes".
+  - Informe Excel (Historial > Descargar informe Excel), con hojas: Resumen, Compra sugerida (agotados y por agotarse en
+    rojo/ámbar), Stock actual, Kardex (todos los productos, con saldo y filtro) y Entregas (a quién salió cada cosa).
+  - Para que la previsión sea útil, ponga en cada producto su "mínimo" (Stock > tocar el producto).
+
+QUÉ HACE
+  - Entrada: tome una foto de la factura y la app lee los productos, cantidades y precios. Usted los revisa, corrige y guarda.
+    También puede registrar entradas a mano. La foto queda guardada con la entrada (ícono 📷 en Historial).
+  - Salida: elija quién recibe (Niño, Patrocinado, Actividad u Otro), su nombre y los productos. No deja sacar más de lo que hay.
+  - Stock: lista por categoría con búsqueda, mínimo de aviso, conteo físico (ajuste) y edición del producto.
+  - Historial: todos los movimientos, anular uno, y descarga en Excel (CSV).
+  - Inicio: productos agotados o por agotarse y entregas del mes por persona.
+
+INSTALAR (igual que la versión cocina)
+  1. Firebase > Firestore Database > Reglas: pegue firestore.rules con sus Gmail reales y publique (si ya lo hizo para cocina, no cambia).
+  2. Suba index.html, sw.js, manifest.webmanifest y los 3 iconos a un repositorio nuevo de GitHub (ej. smartstock-almacen) con GitHub Pages activo.
+  3. Abra la dirección y toque "Entrar con Google".
+  Usa el mismo proyecto de Firebase, pero guarda en colecciones propias (alm_...): no se mezcla con los datos de la cocina.
+
+NOTAS
+  - Leer facturas necesita Internet la primera vez (descarga el lector). Es lectura automática gratuita dentro del celular:
+    funciona mejor con foto recta, buena luz y letra impresa. Siempre revise antes de guardar.
+  - Sin Internet la app abre y registra; al volver la conexión se sincroniza.
+
+DERECHOS DE AUTOR: la app muestra '© 2026 Smart Stock Almacén. Todos los derechos reservados.' en la pantalla de ingreso y al final de Inicio. Para poner su nombre o el de su empresa, cambie TITULAR="" en index.html (ejemplo: TITULAR="Geosep") y en la pantalla de ingreso el texto del pie.
