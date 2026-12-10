@@ -1,4 +1,4 @@
-SMART STOCK ALMACÉN v1.5 (logo: la S de Smart Stock en verde azulado; con aviso de derechos de autor)
+SMART STOCK ALMACÉN v1.7 (diseño de sistema para computadora, personas con código, kardex por producto) (logo: la S de Smart Stock en verde azulado; con aviso de derechos de autor)
 ========================
 Para un almacén donde NO hay ventas: entran productos (compras o donaciones) y salen a niños, patrocinados o actividades.
 
@@ -9,6 +9,15 @@ NOVEDAD v1.1: KARDEX, PREVISIÓN Y INFORME EXCEL
   - Informe Excel (Historial > Descargar informe Excel), con hojas: Resumen, Compra sugerida (agotados y por agotarse en
     rojo/ámbar), Stock actual, Kardex (todos los productos, con saldo y filtro) y Entregas (a quién salió cada cosa).
   - Para que la previsión sea útil, ponga en cada producto su "mínimo" (Stock > tocar el producto).
+
+NOVEDAD v1.7: aviso automático "Hay una versión nueva" con botón Actualizar ahora (aparece cuando usted sube archivos nuevos a GitHub).
+  IMPORTANTE para que funcione: en cada versión nueva suba también sw.js (viene con el número de versión cambiado).
+
+NOVEDAD v1.6
+  - Diseño tipo sistema: menú lateral, panel de control con indicadores y gráfico, tablas ordenadas. En celular sigue funcionando con menú inferior.
+  - Personas (patrocinados, tutores, administrativos) con su CÓDIGO. Se pueden pegar listas como: JUAN MANUEL QUISPE ALANYA   CODIGO: 329
+  - La salida se registra escribiendo el código o el nombre; solo deja entregar a personas registradas.
+  - Pestaña Kardex: entradas, salidas y saldo de cada producto. El Excel suma las hojas Beneficiarios y el código en Entregas.
 
 QUÉ HACE
   - Entrada: tome una foto de la factura y la app lee los productos, cantidades y precios. Usted los revisa, corrige y guarda.

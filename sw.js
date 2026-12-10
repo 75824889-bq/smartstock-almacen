@@ -1,5 +1,5 @@
 /* Smart Stock Almacén - service worker. Cambie V en cada versión nueva. */
-var V="smartstock-almacen-1.5";
+var V="smartstock-almacen-1.7";
 var FILES=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","apple-touch-icon.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(V).then(function(c){return c.addAll(FILES)}));self.skipWaiting()});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!=V}).map(function(k){return caches.delete(k)}))}));self.clients.claim()});
